@@ -1,0 +1,1 @@
+📊 HR Analytics Dashboard** provides a comprehensive view of employee data, hiring trends, department distribution, and workforce performance. It helps analyze attrition rates, workforce growth, and key HR metrics through interactive charts and visuals. 🚀 Users can easily explore patterns, compare departments, and gain insights to support better HR decisions. 📈👥
